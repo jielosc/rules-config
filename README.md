@@ -8,10 +8,10 @@
 
 ### 国内直连，其他代理
 
-![cn-direct QR](https://api.qrserver.com/v1/create-qr-code/?size=260x260&margin=12&data=https%3A%2F%2Fraw.githubusercontent.com%2FPeterLooper%2Frules-config%2Fmain%2Fcn-direct.conf)
+![cn-direct QR](https://api.qrserver.com/v1/create-qr-code/?size=260x260&margin=12&data=https%3A%2F%2Fraw.githubusercontent.com%2Fjielosc%2Frules-config%2Fmain%2Fcn-direct.conf)
 
 ```text
-https://raw.githubusercontent.com/PeterLooper/rules-config/main/cn-direct.conf
+https://raw.githubusercontent.com/jielosc/rules-config/main/cn-direct.conf
 ```
 
 分流顺序：局域网直连 -> Apple Intelligence 等专项规则 -> GFW / 代理域名走代理 -> 中国域名直连 -> 中国 IP（`no-resolve`）直连 -> 其余走代理。
@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/PeterLooper/rules-config/main/cn-direct.conf
 ### 国内直连，其他代理
 
 ```text
-https://raw.githubusercontent.com/PeterLooper/rules-config/main/clash-cn-direct.yaml
+https://raw.githubusercontent.com/jielosc/rules-config/main/clash-cn-direct.yaml
 ```
 
 文件会创建 `PROXY` 策略组并收集订阅中的节点。导入或刷新后，在 `PROXY` 中选择节点。
